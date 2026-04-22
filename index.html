@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact List</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="https://cdn-icons-png.flaticon.com/256/2343/2343694.png" alt="Logo" class="main-logo">
+            <h1>Contact List</h1>
+        </header>
+
+        <form id="contact-form" novalidate>
+            <input type="text" id="name" name="name" list="name-suggestions" autocomplete="off" placeholder="Input your name">
+            <input type="text" id="lastname" name="lastname" list="lastname-suggestions" autocomplete="off" placeholder="Input your lastname">
+            <input type="tel" id="phone" name="phone" list="phone-suggestions" autocomplete="off" placeholder="Input your phone">
+            <input type="text" id="city" name="city" list="city-suggestions" autocomplete="off" placeholder="Input your city">
+            <input type="text" id="address" name="address" list="address-suggestions" autocomplete="off" placeholder="Input your address">
+            
+            <div class="gender-selection">
+                <label><input type="radio" name="gender" value="Female" checked> Female</label>
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+            </div>
+
+            <button type="submit" id="btn-action">ADD</button>
+        </form>
+
+        <datalist id="name-suggestions"></datalist>
+    <datalist id="lastname-suggestions"></datalist>
+    <datalist id="phone-suggestions"></datalist>
+    <datalist id="city-suggestions"></datalist>
+    <datalist id="address-suggestions"></datalist>
+
+        <div id="loading" class="hidden" aria-live="polite" aria-label="Cargando contacto">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+
+        <div id="contact-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

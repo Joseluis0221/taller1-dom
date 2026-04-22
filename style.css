@@ -1,0 +1,131 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: #E6C967; /* El color amarillo de tu imagen */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    position: relative;
+}
+
+/* Arregla el logo gigante */
+.main-logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+h1 { color: white; margin-bottom: 20px; font-size: 2.5rem; }
+
+form { display: flex; flex-direction: column; gap: 10px; }
+
+input {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Oculta la flecha del datalist en navegadores WebKit */
+#name::-webkit-calendar-picker-indicator,
+#lastname::-webkit-calendar-picker-indicator,
+#phone::-webkit-calendar-picker-indicator,
+#city::-webkit-calendar-picker-indicator,
+#address::-webkit-calendar-picker-indicator {
+    display: none !important;
+    -webkit-appearance: none;
+}
+
+.gender-selection {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button#btn-action {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Tarjetas de contacto (Blancas) */
+.contact-card {
+    background: white;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact-info { display: flex; align-items: center; gap: 10px; }
+.actions { display: flex; gap: 10px; cursor: pointer; }
+
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #444;
+    font-size: 1.05rem;
+    line-height: 1;
+}
+
+.icon-btn:hover {
+    color: #111;
+}
+
+#contact-list {
+    margin-top: 14px;
+}
+
+#loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 47%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 5;
+}
+
+.spinner {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow:
+        0 -14px 0 0 #222,
+        10px -10px 0 0 rgba(34, 34, 34, 0.9),
+        14px 0 0 0 rgba(34, 34, 34, 0.8),
+        10px 10px 0 0 rgba(34, 34, 34, 0.7),
+        0 14px 0 0 rgba(34, 34, 34, 0.6),
+        -10px 10px 0 0 rgba(34, 34, 34, 0.5),
+        -14px 0 0 0 rgba(34, 34, 34, 0.4),
+        -10px -10px 0 0 rgba(34, 34, 34, 0.3);
+    animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.hidden { display: none !important; }
